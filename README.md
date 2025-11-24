@@ -23,6 +23,7 @@ I'm a motivated backend developer who loves building practical solutions that ad
 
 ---
 
-<div style="text-align:center;">✨ <i>Start smart, finish strong</i> ✨</div>
+<p align="center">✨ <i>Start smart, finish strong</i> ✨</p>
+
 
 
