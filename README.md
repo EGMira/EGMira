@@ -8,7 +8,6 @@ I'm a motivated backend developer who loves building practical solutions that ad
 
 ##  Technical Skills 
 
-
 **Frontend:**  
 `HTML` · `CSS` · `React.js` 
 
@@ -21,7 +20,7 @@ I'm a motivated backend developer who loves building practical solutions that ad
 **Tools & Platforms:**  
 `Git` · `GitHub` · `Vercel` · `Figma` · `Docker` . `Herd`
 
----
+## 
 
 <p align="center">✨ <i>Start smart, finish strong</i> ✨</p>
 
