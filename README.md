@@ -1,14 +1,13 @@
-![Header](asset/edwardmira_banner.png)
+![Header](Asset/edwardmira_banner.png)
 
----
-
-## About Me <img src="asset/edward_peacesign.png" width="35" style="margin-left:253px;" />
+## About Me 
 
 <div align="justify">
 I'm a motivated backend developer who loves building practical solutions that add value. Always curious, I enjoy learning, tackling new challenges, and finding smarter ways to get things done. I’m passionate about turning ideas into efficient platforms that help teams succeed. My goal is to keep growing and contribute to great projects alongside others.
 </div>
 
-## Technical  Proficiencies <img src="asset/edward_basketball.png" width="35" style="margin-left:137px;" />
+##  Technical Skills 
+
 
 **Frontend:**  
 `HTML` · `CSS` · `React.js` 
@@ -21,3 +20,9 @@ I'm a motivated backend developer who loves building practical solutions that ad
 
 **Tools & Platforms:**  
 `Git` · `GitHub` · `Vercel` · `Figma` · `Docker` . `Herd`
+
+---
+
+<div style="text-align:center;">✨ <i>Start smart, finish strong</i> ✨</div>
+
+
